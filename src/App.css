@@ -1,38 +1,81 @@
-.App {
-  text-align: center;
+/* Reset */
+body {
+  margin: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+/* Full page background + center */
+.page {
+  height: 100vh;
+  width: 100%;
+  background: url("https://picsum.photos/1200/800") no-repeat center center;
+  background-size: cover;
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+}
+
+/* Card */
+.card {
+  width: 350px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.9);
+
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+
+  background: green;
   color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
 }
 
-.App-link {
-  color: #61dafb;
+/* Logout button */
+.logout {
+  background: red;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* List items */
+li {
+  list-style: none;
+  background: #eee;
+  margin: 5px 0;
+  padding: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-radius: 5px;
+}
+
+/* Small buttons inside list */
+li button {
+  margin-left: 5px;
+  padding: 5px 8px;
+  width: auto;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
 }
